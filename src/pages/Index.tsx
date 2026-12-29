@@ -29,6 +29,15 @@ const Index = () => {
     }
   }, [searchParams]);
 
+  // Links such as /#work from other pages: the section isn't there yet when the
+  // browser looks for it, so scroll once the page has rendered.
+  useEffect(() => {
+    const id = window.location.hash.slice(1);
+    if (!id) return;
+    const timer = window.setTimeout(() => document.getElementById(id)?.scrollIntoView({ behavior: 'instant' }), 100);
+    return () => window.clearTimeout(timer);
+  }, []);
+
   return (
     <div className="min-h-screen bg-background">
       <Header />
