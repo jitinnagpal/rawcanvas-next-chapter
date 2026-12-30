@@ -6,9 +6,14 @@ import { trackEstimateCostClicked } from '@/utils/analytics';
 
 const Contact = lazy(() => import('@/components/Contact'));
 
-// Three homes, three palettes. Crossfades every 6s; stays on the first image
+// Four homes, four palettes; the Sanghavi Residence opens. Crossfades every 6s; stays on the first image
 // for visitors who ask their device to reduce motion.
 const HERO_IMAGES = [
+  {
+    src: '/images/homes/sanghavi-residence/tv-wall-large.jpg',
+    alt: 'Living room with a stacked stone wall and a floating walnut console below the television, designed by Mokha Designs',
+    pos: '49% 50%',
+  },
   {
     src: '/images/site/living-mauve.jpg',
     alt: 'Living room in mauve velvet under a large abstract canvas, lit by daylight through sheer curtains, designed by Mokha Designs',
